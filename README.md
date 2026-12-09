@@ -48,3 +48,6 @@ The results below show **associations in this dataset**. They do not show that o
 ## Author
 
 Tarig Siddig | Computer Science graduate, aspiring data analyst
+
+
+![HR Attrition Dashboard](hr-dashboard.png)
